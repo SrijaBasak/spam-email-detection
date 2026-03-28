@@ -1,0 +1,14 @@
+# Secret files - NEVER commit these
+credentials.json
+gmail_token.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
